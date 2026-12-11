@@ -1,0 +1,634 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+:root {
+  --bg-main: #0f171e;
+  --bg-card: #16222a;
+  --bg-card-hover: #1c2b35;
+  --border-color: #243743;
+  --gold: #d49b35;
+  --gold-light: #e8b85d;
+  --teal-badge: #133b3a;
+  --teal-text: #4dd0c8;
+  --text-main: #ffffff;
+  --text-muted: #b0bec5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  direction: rtl;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* الهيدر والشعار */
+.hero-header {
+  text-align: center;
+  padding: 20px 0 35px;
+}
+
+.logo-wrapper {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  padding: 6px;
+  background-color: var(--bg-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(212, 155, 53, 0.2);
+}
+
+.logo-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.batch-badge {
+  display: inline-block;
+  background-color: var(--teal-badge);
+  color: var(--teal-text);
+  border: 1px solid rgba(77, 208, 200, 0.3);
+  padding: 4px 18px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.main-title {
+  font-size: 2.1rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.main-title span {
+  color: var(--gold);
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* عناوين الأقسام */
+.section-heading {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin: 30px 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border-color);
+}
+
+/* كروت الأقسام */
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.dept-card {
+  display: block;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-right: 4px solid var(--gold);
+  border-radius: 14px;
+  padding: 22px;
+  text-decoration: none;
+  color: var(--text-main);
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.dept-card:hover {
+  transform: translateY(-4px);
+  background-color: var(--bg-card-hover);
+  border-color: var(--gold);
+}
+
+.dept-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.dept-icon {
+  font-size: 1.6rem;
+  background: rgba(212, 155, 53, 0.12);
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dept-card h3 {
+  color: var(--gold);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.dept-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+/* قسم مطور الموقع */
+.developer-section {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 30px 25px;
+  margin-top: 45px;
+}
+
+.dev-profile {
+  text-align: center;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dev-avatar {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 16px;
+  border: 3px solid var(--gold);
+  display: block;
+  margin: 0 auto 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+}
+
+.dev-name {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--gold);
+}
+
+.dev-role {
+  color: var(--teal-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.dev-message p {
+  color: #dce4e8;
+  font-size: 0.96rem;
+  margin-bottom: 14px;
+  text-align: justify;
+}
+
+.thanks-box {
+  background: rgba(212, 155, 53, 0.08);
+  border-right: 3px solid var(--gold);
+  padding: 15px 18px;
+  border-radius: 8px;
+  margin-top: 18px;
+}
+
+.thanks-box p {
+  margin-bottom: 8px;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  padding: 25px 0 10px;
+  border-top: 1px solid var(--border-color);
+  margin-top: 35px;
+}
+
+/* التواصل مع المطور */
+.contact-dev {
+  margin-top: 18px;
+}
+
+.contact-title {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.social-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.social-btn:hover {
+  transform: translateY(-3px);
+  color: #ffffff;
+}
+
+.social-btn.whatsapp:hover {
+  background-color: #25d366;
+  border-color: #25d366;
+}
+
+.social-btn.facebook:hover {
+  background-color: #1877f2;
+  border-color: #1877f2;
+}
+
+.social-btn.instagram:hover {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  border-color: #d6249f;
+}
+
+.social-btn.gmail:hover {
+  background-color: #ea4335;
+  border-color: #ea4335;
+}
+
+/* تنسيقات صفحة القسم والتفاصيل متناسقة مع الثيم الداكن للموقع */
+.carpentry-page .dept-top-banner,
+.carpentry-page .item-top-banner {
+  background: linear-gradient(135deg, #1E1510 0%, #3E2723 100%);
+  color: #FFFFFF;
+  padding: 35px 20px;
+  text-align: center;
+  border-bottom: 4px solid #D97706;
+}
+
+.carpentry-page .top-nav {
+  max-width: 1200px;
+  margin: 0 auto 15px;
+  text-align: right;
+}
+
+.carpentry-page .nav-back {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.carpentry-page .nav-back:hover {
+  background: #D97706;
+  color: #000;
+}
+
+.carpentry-page .about-box {
+  max-width: 850px;
+  margin: 15px auto 0;
+  background: rgba(0, 0, 0, 0.35);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(217, 119, 6, 0.3);
+}
+
+.carpentry-page .about-box h3 {
+  color: #FBBF24;
+  margin-bottom: 8px;
+}
+
+.carpentry-page .about-box p {
+  color: #E2E8F0;
+}
+
+/* شريط البحث العام */
+.carpentry-page .global-search-wrapper {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.carpentry-page .search-input {
+  width: 100%;
+  max-width: 600px;
+  padding: 14px 22px;
+  background: #1E293B;
+  color: #FFFFFF;
+  border: 2px solid #D97706;
+  border-radius: 50px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.carpentry-page .search-input::placeholder {
+  color: #94A3B8;
+}
+
+/* أزرار الخانات الخمس */
+.carpentry-page .tabs-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.carpentry-page .tab-btn {
+  padding: 12px 20px;
+  background: #1E293B;
+  border: 1.5px solid #334155;
+  border-radius: 10px;
+  font-weight: 700;
+  color: #F8FAFC;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.carpentry-page .tab-btn.active,
+.carpentry-page .tab-btn:hover {
+  background: #D97706;
+  color: #FFFFFF;
+  border-color: #D97706;
+}
+
+/* كروت العناصر (تم تظبيط أبعاد الصور هنا لتظهر كاملة بدون قص) */
+.carpentry-page .items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+.carpentry-page .item-card {
+  background: #1E293B;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #334155;
+  text-decoration: none;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+}
+
+.carpentry-page .item-card:hover {
+  transform: translateY(-5px);
+  border-color: #D97706;
+  box-shadow: 0 10px 25px rgba(217, 119, 6, 0.2);
+}
+
+.carpentry-page .item-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  background-color: #0F172A;
+  padding: 10px;
+}
+
+.carpentry-page .item-card-body {
+  padding: 16px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.carpentry-page .item-card h3 {
+  color: #FFFFFF;
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.carpentry-page .view-badge {
+  color: #FBBF24;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* صفحة التفاصيل (item.html) */
+.carpentry-page .detail-card {
+  background: #1E293B;
+  border-radius: 16px;
+  padding: 30px;
+  border: 1px solid #334155;
+}
+
+.carpentry-page .detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.carpentry-page .detail-img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+  background-color: #0F172A;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #475569;
+}
+
+.carpentry-page .detail-category-tag {
+  display: inline-block;
+  background: rgba(217, 119, 6, 0.2);
+  color: #FBBF24;
+  border: 1px solid #D97706;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.carpentry-page .detail-info h2 {
+  color: #FFFFFF;
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+}
+
+.carpentry-page .info-block {
+  background: #0F172A;
+  padding: 18px;
+  border-radius: 10px;
+  border-right: 4px solid #D97706;
+  margin-bottom: 18px;
+}
+
+.carpentry-page .info-block h4 {
+  color: #FBBF24;
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.carpentry-page .info-block p {
+  color: #E2E8F0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.carpentry-page .empty-msg {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px;
+  color: #94A3B8;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .carpentry-page .detail-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.carpentry-page .detail-images-stack {
+  display: flex;
+  flex-direction: column;
+}
+.carpentry-page .img-caption {
+  display: block;
+  color: #FBBF24;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* =========================================
+   هوية لونية مخصصة لكل قسم
+   ========================================= */
+
+/* 1. ثيم قسم السيارات (أزرق معدني احترافي) */
+body.theme-cars .dept-top-banner,
+body.theme-cars .item-top-banner {
+  background: linear-gradient(135deg, #0B192C 0%, #1E3A8A 100%);
+  border-bottom-color: #3B82F6;
+}
+body.theme-cars .nav-back:hover,
+body.theme-cars .tab-btn.active,
+body.theme-cars .tab-btn:hover {
+  background-color: #2563EB;
+  border-color: #3B82F6;
+  color: #FFFFFF;
+}
+body.theme-cars .about-box { border-color: rgba(59, 130, 246, 0.35); }
+body.theme-cars .about-box h3,
+body.theme-cars .view-badge,
+body.theme-cars .info-block h4,
+body.theme-cars .img-caption { color: #60A5FA; }
+body.theme-cars .search-input { border-color: #3B82F6; }
+body.theme-cars .item-card:hover {
+  border-color: #3B82F6;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.25);
+}
+body.theme-cars .detail-category-tag {
+  background: rgba(59, 130, 246, 0.18);
+  color: #60A5FA;
+  border-color: #3B82F6;
+}
+body.theme-cars .info-block { border-right-color: #3B82F6; }
+
+/* 2. ثيم قسم الكهرباء (سماوي كهربائي - جاهز للإضافة) */
+body.theme-electricity .dept-top-banner,
+body.theme-electricity .item-top-banner {
+  background: linear-gradient(135deg, #082F49 0%, #0E7490 100%);
+  border-bottom-color: #06B6D4;
+}
+body.theme-electricity .nav-back:hover,
+body.theme-electricity .tab-btn.active,
+body.theme-electricity .tab-btn:hover {
+  background-color: #0891B2;
+  border-color: #06B6D4;
+  color: #FFFFFF;
+}
+body.theme-electricity .about-box { border-color: rgba(6, 182, 212, 0.35); }
+body.theme-electricity .about-box h3,
+body.theme-electricity .view-badge,
+body.theme-electricity .info-block h4,
+body.theme-electricity .img-caption { color: #22D3EE; }
+body.theme-electricity .search-input { border-color: #06B6D4; }
+body.theme-electricity .item-card:hover {
+  border-color: #06B6D4;
+  box-shadow: 0 10px 25px rgba(6, 182, 212, 0.25);
+}
+body.theme-electricity .detail-category-tag {
+  background: rgba(6, 182, 212, 0.18);
+  color: #22D3EE;
+  border-color: #06B6D4;
+}
+body.theme-electricity .info-block { border-right-color: #06B6D4; }
+
+/* 3. ثيم قسم الزخرفة (بنفسجي فني - جاهز للإضافة) */
+body.theme-decoration .dept-top-banner,
+body.theme-decoration .item-top-banner {
+  background: linear-gradient(135deg, #2E1065 0%, #581C87 100%);
+  border-bottom-color: #A855F7;
+}
+body.theme-decoration .nav-back:hover,
+body.theme-decoration .tab-btn.active,
+body.theme-decoration .tab-btn:hover {
+  background-color: #9333EA;
+  border-color: #A855F7;
+  color: #FFFFFF;
+}
+body.theme-decoration .about-box { border-color: rgba(168, 85, 247, 0.35); }
+body.theme-decoration .about-box h3,
+body.theme-decoration .view-badge,
+body.theme-decoration .info-block h4,
+body.theme-decoration .img-caption { color: #C084FC; }
+body.theme-decoration .search-input { border-color: #A855F7; }
+body.theme-decoration .item-card:hover {
+  border-color: #A855F7;
+  box-shadow: 0 10px 25px rgba(168, 85, 247, 0.25);
+}
+body.theme-decoration .detail-category-tag {
+  background: rgba(168, 85, 247, 0.18);
+  color: #C084FC;
+  border-color: #A855F7;
+}
+body.theme-decoration .info-block { border-right-color: #A855F7; }
+
+/* تمييز حدود كروت الأقسام في الصفحة الرئيسية */
+.dept-card.card-cars { border-right-color: #3B82F6; }
+.dept-card.card-cars h3 { color: #60A5FA; }
+
+.dept-card.card-electricity { border-right-color: #06B6D4; }
+.dept-card.card-electricity h3 { color: #22D3EE; }
+
+.dept-card.card-decoration { border-right-color: #A855F7; }
+.dept-card.card-decoration h3 { color: #C084FC; }

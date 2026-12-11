@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل القسم - دليلك داخل الورشة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="carpentry-page">
+    <header class="dept-top-banner">
+        <div class="top-nav">
+            <a href="index.html" class="nav-back">→ الرئيسية</a>
+        </div>
+        <h1 id="deptTitle">اسم القسم</h1>
+        <div class="about-box">
+            <h3>نبذة عن القسم</h3>
+            <p id="deptAbout"></p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- شريط البحث الشامل داخل القسم -->
+        <div class="global-search-wrapper">
+            <input type="text" id="globalSearch" class="search-input" placeholder="🔍 ابحث في جميع محتويات القسم...">
+        </div>
+
+        <!-- الخانات الخمس -->
+        <div class="tabs-nav" id="tabsNav"></div>
+
+       
+
+        <!-- شبكة العناصر -->
+        <div class="items-grid" id="itemsGrid"></div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
