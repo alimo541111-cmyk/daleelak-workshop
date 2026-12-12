@@ -648,6 +648,11 @@ html, body {
   max-width: 100%;
   word-wrap: break-word;
 }
+
+.carpentry-page .detail-img {
+  max-width: 100%;
+  height: auto;
+}
 /* ضبط جميع الصور داخل صفحة التفاصيل ومنع خروجها عن الشاشة */
 .carpentry-page .detail-card img,
 .carpentry-page .detail-images-stack img {
@@ -658,9 +663,4 @@ html, body {
   object-fit: contain;
   box-sizing: border-box;
   display: block;
-}
-
-.carpentry-page .detail-img {
-  max-width: 100%;
-  height: auto;
 }
