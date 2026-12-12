@@ -632,3 +632,24 @@ body.theme-decoration .info-block { border-right-color: #A855F7; }
 
 .dept-card.card-decoration { border-right-color: #A855F7; }
 .dept-card.card-decoration h3 { color: #C084FC; }
+
+/* منع خروج النصوص والصور خارج شاشة الموبايل */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.carpentry-page .detail-card,
+.carpentry-page .detail-content,
+.carpentry-page .detail-info,
+.carpentry-page .detail-images-stack,
+.carpentry-page .info-block {
+  min-width: 0;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.carpentry-page .detail-img {
+  max-width: 100%;
+  height: auto;
+}
