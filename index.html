@@ -11,7 +11,8 @@
 <meta http-equiv="X-Frame-Options" content="DENY">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:;">
 
-
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
 
 
 
@@ -165,6 +166,15 @@
       جميع الحقوق محفوظة &copy; 2027 - دليلك الشامل داخل الورشة | تصميم وتطوير: علي محمد بدر
     </footer>
   </div>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js');
+    });
+  }
+</script>
+
+  
 
 </body>
 </html>
