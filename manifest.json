@@ -1,0 +1,23 @@
+{
+  "name": "دليلك داخل الورشة",
+  "short_name": "دليلك بالورشة",
+  "description": "المرجع التعليمي المصور لطلاب التعليم الفني الصناعي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "images/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "images/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
