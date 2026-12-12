@@ -664,3 +664,14 @@ html, body {
   box-sizing: border-box;
   display: block;
 }
+* {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.detail-card img,
+#item-detail img {
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+}
