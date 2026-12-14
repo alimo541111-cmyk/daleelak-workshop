@@ -664,14 +664,159 @@ html, body {
   box-sizing: border-box;
   display: block;
 }
-* {
-  max-width: 100%;
-  box-sizing: border-box;
+/* =========================================
+   هوية لونية للأقسام الأربعة الجديدة (الرئيسية + الداخلية)
+   ========================================= */
+
+/* 4. ثيم قسم الملابس الجاهزة (وردي فوشيا) */
+body.theme-clothes .dept-top-banner,
+body.theme-clothes .item-top-banner {
+  background: linear-gradient(135deg, #3B0722 0%, #831843 100%);
+  border-bottom-color: #EC4899;
+}
+body.theme-clothes .nav-back:hover,
+body.theme-clothes .tab-btn.active,
+body.theme-clothes .tab-btn:hover {
+  background-color: #DB2777;
+  border-color: #EC4899;
+  color: #FFFFFF;
+}
+body.theme-clothes .about-box { border-color: rgba(236, 72, 153, 0.35); }
+body.theme-clothes .about-box h3,
+body.theme-clothes .view-badge,
+body.theme-clothes .info-block h4,
+body.theme-clothes .img-caption { color: #F472B6; }
+body.theme-clothes .search-input { border-color: #EC4899; }
+body.theme-clothes .item-card:hover {
+  border-color: #EC4899;
+  box-shadow: 0 10px 25px rgba(236, 72, 153, 0.25);
+}
+body.theme-clothes .detail-category-tag {
+  background: rgba(236, 72, 153, 0.18);
+  color: #F472B6;
+  border-color: #EC4899;
+}
+body.theme-clothes .info-block { border-right-color: #EC4899; }
+
+/* 5. ثيم قسم اللحام وتشكيل المعادن (أحمر ناري) */
+body.theme-welding .dept-top-banner,
+body.theme-welding .item-top-banner {
+  background: linear-gradient(135deg, #350A0A 0%, #7F1D1D 100%);
+  border-bottom-color: #EF4444;
+}
+body.theme-welding .nav-back:hover,
+body.theme-welding .tab-btn.active,
+body.theme-welding .tab-btn:hover {
+  background-color: #DC2626;
+  border-color: #EF4444;
+  color: #FFFFFF;
+}
+body.theme-welding .about-box { border-color: rgba(239, 68, 68, 0.35); }
+body.theme-welding .about-box h3,
+body.theme-welding .view-badge,
+body.theme-welding .info-block h4,
+body.theme-welding .img-caption { color: #F87171; }
+body.theme-welding .search-input { border-color: #EF4444; }
+body.theme-welding .item-card:hover {
+  border-color: #EF4444;
+  box-shadow: 0 10px 25px rgba(239, 68, 68, 0.25);
+}
+body.theme-welding .detail-category-tag {
+  background: rgba(239, 68, 68, 0.18);
+  color: #F87171;
+  border-color: #EF4444;
+}
+body.theme-welding .info-block { border-right-color: #EF4444; }
+
+/* 6. ثيم قسم التبريد والتكييف (أخضر زمردي منعش) */
+body.theme-hvac .dept-top-banner,
+body.theme-hvac .item-top-banner {
+  background: linear-gradient(135deg, #022C22 0%, #065F46 100%);
+  border-bottom-color: #10B981;
+}
+body.theme-hvac .nav-back:hover,
+body.theme-hvac .tab-btn.active,
+body.theme-hvac .tab-btn:hover {
+  background-color: #059669;
+  border-color: #10B981;
+  color: #FFFFFF;
+}
+body.theme-hvac .about-box { border-color: rgba(16, 185, 129, 0.35); }
+body.theme-hvac .about-box h3,
+body.theme-hvac .view-badge,
+body.theme-hvac .info-block h4,
+body.theme-hvac .img-caption { color: #34D399; }
+body.theme-hvac .search-input { border-color: #10B981; }
+body.theme-hvac .item-card:hover {
+  border-color: #10B981;
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.25);
+}
+body.theme-hvac .detail-category-tag {
+  background: rgba(16, 185, 129, 0.18);
+  color: #34D399;
+  border-color: #10B981;
+}
+body.theme-hvac .info-block { border-right-color: #10B981; }
+
+/* 7. ثيم قسم البترول (ذهبي صناعي) */
+body.theme-petroleum .dept-top-banner,
+body.theme-petroleum .item-top-banner {
+  background: linear-gradient(135deg, #241B04 0%, #713F12 100%);
+  border-bottom-color: #EAB308;
+}
+body.theme-petroleum .nav-back:hover,
+body.theme-petroleum .tab-btn.active,
+body.theme-petroleum .tab-btn:hover {
+  background-color: #CA8A04;
+  border-color: #EAB308;
+  color: #FFFFFF;
+}
+body.theme-petroleum .about-box { border-color: rgba(234, 179, 8, 0.35); }
+body.theme-petroleum .about-box h3,
+body.theme-petroleum .view-badge,
+body.theme-petroleum .info-block h4,
+body.theme-petroleum .img-caption { color: #FACC15; }
+body.theme-petroleum .search-input { border-color: #EAB308; }
+body.theme-petroleum .item-card:hover {
+  border-color: #EAB308;
+  box-shadow: 0 10px 25px rgba(234, 179, 8, 0.25);
+}
+body.theme-petroleum .detail-category-tag {
+  background: rgba(234, 179, 8, 0.18);
+  color: #FACC15;
+  border-color: #EAB308;
+}
+body.theme-petroleum .info-block { border-right-color: #EAB308; }
+
+
+/* =========================================
+   توحيد لون أسماء وكروت الأقسام في الصفحة الرئيسية مع الأقسام القديمة
+   ========================================= */
+.dept-card[href*="dept=clothes"],
+.dept-card[href*="dept=welding"],
+.dept-card[href*="dept=hvac"],
+.dept-card[href*="dept=petroleum"] {
+  border-right: 4px solid var(--gold);
 }
 
-.detail-card img,
-#item-detail img {
-  width: auto !important;
-  max-width: 100% !important;
-  height: auto !important;
+.dept-card[href*="dept=clothes"]:hover,
+.dept-card[href*="dept=welding"]:hover,
+.dept-card[href*="dept=hvac"]:hover,
+.dept-card[href*="dept=petroleum"]:hover {
+  border-color: var(--gold);
+  box-shadow: none;
+}
+
+.dept-card[href*="dept=clothes"] h3,
+.dept-card[href*="dept=welding"] h3,
+.dept-card[href*="dept=hvac"] h3,
+.dept-card[href*="dept=petroleum"] h3 {
+  color: var(--gold);
+}
+
+.dept-card[href*="dept=clothes"] .dept-icon,
+.dept-card[href*="dept=welding"] .dept-icon,
+.dept-card[href*="dept=hvac"] .dept-icon,
+.dept-card[href*="dept=petroleum"] .dept-icon {
+  background: rgba(212, 155, 53, 0.12);
 }
