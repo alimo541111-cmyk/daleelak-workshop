@@ -150,6 +150,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
 .dept-card h3 {
@@ -360,7 +361,7 @@ footer {
   color: #94A3B8;
 }
 
-/* أزرار الخانات الخمس */
+/* أزرار الخانات */
 .carpentry-page .tabs-nav {
   display: flex;
   flex-wrap: wrap;
@@ -387,7 +388,7 @@ footer {
   border-color: #D97706;
 }
 
-/* كروت العناصر (تم تظبيط أبعاد الصور هنا لتظهر كاملة بدون قص) */
+/* كروت العناصر */
 .carpentry-page .items-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -563,7 +564,7 @@ body.theme-cars .detail-category-tag {
 }
 body.theme-cars .info-block { border-right-color: #3B82F6; }
 
-/* 2. ثيم قسم الكهرباء (سماوي كهربائي - جاهز للإضافة) */
+/* 2. ثيم قسم الكهرباء (سماوي كهربائي) */
 body.theme-electricity .dept-top-banner,
 body.theme-electricity .item-top-banner {
   background: linear-gradient(135deg, #082F49 0%, #0E7490 100%);
@@ -593,7 +594,7 @@ body.theme-electricity .detail-category-tag {
 }
 body.theme-electricity .info-block { border-right-color: #06B6D4; }
 
-/* 3. ثيم قسم الزخرفة (بنفسجي فني - جاهز للإضافة) */
+/* 3. ثيم قسم الزخرفة (بنفسجي فني) */
 body.theme-decoration .dept-top-banner,
 body.theme-decoration .item-top-banner {
   background: linear-gradient(135deg, #2E1065 0%, #581C87 100%);
@@ -623,16 +624,6 @@ body.theme-decoration .detail-category-tag {
 }
 body.theme-decoration .info-block { border-right-color: #A855F7; }
 
-/* تمييز حدود كروت الأقسام في الصفحة الرئيسية */
-.dept-card.card-cars { border-right-color: #3B82F6; }
-.dept-card.card-cars h3 { color: #60A5FA; }
-
-.dept-card.card-electricity { border-right-color: #06B6D4; }
-.dept-card.card-electricity h3 { color: #22D3EE; }
-
-.dept-card.card-decoration { border-right-color: #A855F7; }
-.dept-card.card-decoration h3 { color: #C084FC; }
-
 /* منع خروج النصوص والصور خارج شاشة الموبايل */
 html, body {
   overflow-x: hidden;
@@ -653,7 +644,7 @@ html, body {
   max-width: 100%;
   height: auto;
 }
-/* ضبط جميع الصور داخل صفحة التفاصيل ومنع خروجها عن الشاشة */
+
 .carpentry-page .detail-card img,
 .carpentry-page .detail-images-stack img {
   width: 100% !important;
@@ -664,9 +655,6 @@ html, body {
   box-sizing: border-box;
   display: block;
 }
-/* =========================================
-   هوية لونية للأقسام الأربعة الجديدة (الرئيسية + الداخلية)
-   ========================================= */
 
 /* 4. ثيم قسم الملابس الجاهزة (وردي فوشيا) */
 body.theme-clothes .dept-top-banner,
@@ -788,21 +776,114 @@ body.theme-petroleum .detail-category-tag {
 }
 body.theme-petroleum .info-block { border-right-color: #EAB308; }
 
+/* 8. ثيم قسم بناء السفن (نيلي بحري فولاذي) */
+body.theme-shipbuilding .dept-top-banner,
+body.theme-shipbuilding .item-top-banner {
+  background: linear-gradient(135deg, #0F172A 0%, #3730A3 100%);
+  border-bottom-color: #6366F1;
+}
+body.theme-shipbuilding .nav-back:hover,
+body.theme-shipbuilding .tab-btn.active,
+body.theme-shipbuilding .tab-btn:hover {
+  background-color: #4F46E5;
+  border-color: #6366F1;
+  color: #FFFFFF;
+}
+body.theme-shipbuilding .about-box { border-color: rgba(99, 102, 241, 0.35); }
+body.theme-shipbuilding .about-box h3,
+body.theme-shipbuilding .view-badge,
+body.theme-shipbuilding .info-block h4,
+body.theme-shipbuilding .img-caption { color: #A5B4FC; }
+body.theme-shipbuilding .search-input { border-color: #6366F1; }
+body.theme-shipbuilding .item-card:hover {
+  border-color: #6366F1;
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.25);
+}
+body.theme-shipbuilding .detail-category-tag {
+  background: rgba(99, 102, 241, 0.18);
+  color: #A5B4FC;
+  border-color: #6366F1;
+}
+body.theme-shipbuilding .info-block { border-right-color: #6366F1; }
 
-/* =========================================
-   توحيد لون أسماء وكروت الأقسام في الصفحة الرئيسية مع الأقسام القديمة
-   ========================================= */
+/* 9. ثيم قسم شبكات المياه (تركواز مائي) */
+body.theme-water-networks .dept-top-banner,
+body.theme-water-networks .item-top-banner {
+  background: linear-gradient(135deg, #042F2E 0%, #0F766E 100%);
+  border-bottom-color: #14B8A6;
+}
+body.theme-water-networks .nav-back:hover,
+body.theme-water-networks .tab-btn.active,
+body.theme-water-networks .tab-btn:hover {
+  background-color: #0D9488;
+  border-color: #14B8A6;
+  color: #FFFFFF;
+}
+body.theme-water-networks .about-box { border-color: rgba(20, 184, 166, 0.35); }
+body.theme-water-networks .about-box h3,
+body.theme-water-networks .view-badge,
+body.theme-water-networks .info-block h4,
+body.theme-water-networks .img-caption { color: #5EEAD4; }
+body.theme-water-networks .search-input { border-color: #14B8A6; }
+body.theme-water-networks .item-card:hover {
+  border-color: #14B8A6;
+  box-shadow: 0 10px 25px rgba(20, 184, 166, 0.25);
+}
+body.theme-water-networks .detail-category-tag {
+  background: rgba(20, 184, 166, 0.18);
+  color: #5EEAD4;
+  border-color: #14B8A6;
+}
+body.theme-water-networks .info-block { border-right-color: #14B8A6; }
+
+/* 10. ثيم قسم التريكو (برتقالي صوفي دافئ) */
+body.theme-knitting .dept-top-banner,
+body.theme-knitting .item-top-banner {
+  background: linear-gradient(135deg, #3B1506 0%, #9A3412 100%);
+  border-bottom-color: #F97316;
+}
+body.theme-knitting .nav-back:hover,
+body.theme-knitting .tab-btn.active,
+body.theme-knitting .tab-btn:hover {
+  background-color: #EA580C;
+  border-color: #F97316;
+  color: #FFFFFF;
+}
+body.theme-knitting .about-box { border-color: rgba(249, 115, 22, 0.35); }
+body.theme-knitting .about-box h3,
+body.theme-knitting .view-badge,
+body.theme-knitting .info-block h4,
+body.theme-knitting .img-caption { color: #FDBA74; }
+body.theme-knitting .search-input { border-color: #F97316; }
+body.theme-knitting .item-card:hover {
+  border-color: #F97316;
+  box-shadow: 0 10px 25px rgba(249, 115, 22, 0.25);
+}
+body.theme-knitting .detail-category-tag {
+  background: rgba(249, 115, 22, 0.18);
+  color: #FDBA74;
+  border-color: #F97316;
+}
+body.theme-knitting .info-block { border-right-color: #F97316; }
+
+/* توحيد لون أسماء وكروت الأقسام في الصفحة الرئيسية مع الأقسام القديمة */
 .dept-card[href*="dept=clothes"],
 .dept-card[href*="dept=welding"],
 .dept-card[href*="dept=hvac"],
-.dept-card[href*="dept=petroleum"] {
+.dept-card[href*="dept=petroleum"],
+.dept-card[href*="dept=shipbuilding"],
+.dept-card[href*="dept=water-networks"],
+.dept-card[href*="dept=knitting"] {
   border-right: 4px solid var(--gold);
 }
 
 .dept-card[href*="dept=clothes"]:hover,
 .dept-card[href*="dept=welding"]:hover,
 .dept-card[href*="dept=hvac"]:hover,
-.dept-card[href*="dept=petroleum"]:hover {
+.dept-card[href*="dept=petroleum"]:hover,
+.dept-card[href*="dept=shipbuilding"]:hover,
+.dept-card[href*="dept=water-networks"]:hover,
+.dept-card[href*="dept=knitting"]:hover {
   border-color: var(--gold);
   box-shadow: none;
 }
@@ -810,13 +891,19 @@ body.theme-petroleum .info-block { border-right-color: #EAB308; }
 .dept-card[href*="dept=clothes"] h3,
 .dept-card[href*="dept=welding"] h3,
 .dept-card[href*="dept=hvac"] h3,
-.dept-card[href*="dept=petroleum"] h3 {
+.dept-card[href*="dept=petroleum"] h3,
+.dept-card[href*="dept=shipbuilding"] h3,
+.dept-card[href*="dept=water-networks"] h3,
+.dept-card[href*="dept=knitting"] h3 {
   color: var(--gold);
 }
 
 .dept-card[href*="dept=clothes"] .dept-icon,
 .dept-card[href*="dept=welding"] .dept-icon,
 .dept-card[href*="dept=hvac"] .dept-icon,
-.dept-card[href*="dept=petroleum"] .dept-icon {
+.dept-card[href*="dept=petroleum"] .dept-icon,
+.dept-card[href*="dept=shipbuilding"] .dept-icon,
+.dept-card[href*="dept=water-networks"] .dept-icon,
+.dept-card[href*="dept=knitting"] .dept-icon {
   background: rgba(212, 155, 53, 0.12);
 }

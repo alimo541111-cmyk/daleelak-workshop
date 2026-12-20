@@ -14,7 +14,6 @@
 
   <!-- ترويسات الحماية الأساسية -->
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="X-Frame-Options" content="DENY">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:;">
 </head>
 <body>
@@ -106,6 +105,33 @@
           </div>
           <p>أبراج الحفر، وحدات فصل الغاز والخزانات، الصمامات الصناعية، المضخات، أجهزة القياس، وإجراءات الحماية والزي الكامل.</p>
         </a>
+
+        <!-- قسم بناء السفن -->
+        <a href="department.html?dept=shipbuilding" class="dept-card">
+          <div class="dept-header">
+            <div class="dept-icon">🚢</div>
+            <h3>قسم بناء السفن</h3>
+          </div>
+          <p>معدات وماكينات الورش البحرية، أجهزة الفحص والقياس، عدد تجهيز البدن، الخامات البحرية، وإجراءات الحماية والزي الكامل.</p>
+        </a>
+
+        <!-- قسم شبكات المياه -->
+        <a href="department.html?dept=water-networks" class="dept-card">
+          <div class="dept-header">
+            <div class="dept-icon">💧</div>
+            <h3>قسم شبكات المياه</h3>
+          </div>
+          <p>ماكينات لحام وتنفيذ المواسير، أجهزة الضغط وكشف التسريب، المحابس والوصلات، وإجراءات الحماية والزي الكامل.</p>
+        </a>
+
+        <!-- قسم التريكو -->
+        <a href="department.html?dept=knitting" class="dept-card">
+          <div class="dept-header">
+            <div class="dept-icon">🧶</div>
+            <h3>قسم التريكو</h3>
+          </div>
+          <p>ماكينات التريكو المستطيل والدائري والجاكار والريمي، أجهزة الفحص، أنواع الخيوط، وإجراءات الحماية والزي الكامل.</p>
+        </a>
       </div>
 
       <!-- قسم مطور الموقع -->
@@ -174,11 +200,11 @@
     </footer>
   </div>
 
-  <!-- تشغيل وضع العمل بدون إنترنت (PWA) -->
+  <!-- تشغيل وضع العمل بدون إنترنت (PWA) فقط على السيرفر أو GitHub Pages -->
   <script>
-    if ('serviceWorker' in navigator) {
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js');
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
       });
     }
   </script>
