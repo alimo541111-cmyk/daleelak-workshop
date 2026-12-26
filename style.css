@@ -907,3 +907,80 @@ body.theme-knitting .info-block { border-right-color: #F97316; }
 .dept-card[href*="dept=knitting"] .dept-icon {
   background: rgba(212, 155, 53, 0.12);
 }
+
+
+
+/* 11. ثيم قسم الغطس (أزرق محيطي عميق) */
+body.theme-diving .dept-top-banner,
+body.theme-diving .item-top-banner {
+  background: linear-gradient(135deg, #041C2C 0%, #0C4A6E 100%);
+  border-bottom-color: #0EA5E9;
+}
+body.theme-diving .nav-back:hover,
+body.theme-diving .tab-btn.active,
+body.theme-diving .tab-btn:hover {
+  background-color: #0284C7;
+  border-color: #0EA5E9;
+  color: #FFFFFF;
+}
+body.theme-diving .about-box { border-color: rgba(14, 165, 233, 0.35); }
+body.theme-diving .about-box h3,
+body.theme-diving .view-badge,
+body.theme-diving .info-block h4,
+body.theme-diving .img-caption { color: #38BDF8; }
+body.theme-diving .search-input { border-color: #0EA5E9; }
+body.theme-diving .item-card:hover {
+  border-color: #0EA5E9;
+  box-shadow: 0 10px 25px rgba(14, 165, 233, 0.25);
+}
+body.theme-diving .detail-category-tag {
+  background: rgba(14, 165, 233, 0.18);
+  color: #38BDF8;
+  border-color: #0EA5E9;
+}
+body.theme-diving .info-block { border-right-color: #0EA5E9; }
+
+/* 12. ثيم قسم التشغيل على الماكينات / الخراطة (رمادي فولاذي) */
+body.theme-machining .dept-top-banner,
+body.theme-machining .item-top-banner {
+  background: linear-gradient(135deg, #0F172A 0%, #334155 100%);
+  border-bottom-color: #94A3B8;
+}
+body.theme-machining .nav-back:hover,
+body.theme-machining .tab-btn.active,
+body.theme-machining .tab-btn:hover {
+  background-color: #475569;
+  border-color: #94A3B8;
+  color: #FFFFFF;
+}
+body.theme-machining .about-box { border-color: rgba(148, 163, 184, 0.35); }
+body.theme-machining .about-box h3,
+body.theme-machining .view-badge,
+body.theme-machining .info-block h4,
+body.theme-machining .img-caption { color: #CBD5E1; }
+body.theme-machining .search-input { border-color: #94A3B8; }
+body.theme-machining .item-card:hover {
+  border-color: #94A3B8;
+  box-shadow: 0 10px 25px rgba(148, 163, 184, 0.25);
+}
+body.theme-machining .detail-category-tag {
+  background: rgba(148, 163, 184, 0.18);
+  color: #CBD5E1;
+  border-color: #94A3B8;
+}
+body.theme-machining .info-block { border-right-color: #94A3B8; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

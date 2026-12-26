@@ -2360,5 +2360,378 @@ petroleum: {
                 benefit: "تضمن فصل الكهرباء وتأمين الماكينة تماماً قبل الصيانة أو استبدال الإبر، وتساعد في تنظيف الوبر المتراكم القابل للاشتعال، مع حماية العاملين من الاستنشاق والانزلاق."
             }
         ]
+    },
+
+
+    diving: {
+        id: "diving",
+        title: "قسم الغطس",
+        shortDesc: "تعرف على معدات الغطس والهواء المضغوط، أجهزة الملاحة والقياس، العدد والأدوات تحت الماء، معدات الإنقاذ، وإجراءات الحماية والزي الكامل.",
+        about: "يُعد قسم الغطس (الغطس التجاري والبحري) من التخصصات الفنية المميزة في مجال الأعمال البحرية؛ حيث يتدرب الطالب على استخدام معدات التنفس تحت الماء، وإجراءات الفحص والصيانة البحرية، واللحام والقطع تحت الماء، وقواعد الغوص الآمن وفق أعلى معايير السلامة المهنية.",
+        categories: [
+            { id: "diving-gear", name: "معدات التنفس والهواء المضغوط" },
+            { id: "diving-measuring", name: "أجهزة القياس والملاحة والاتصال" },
+            { id: "underwater-tools", name: "العدد والأدوات البحرية وتحت الماء" },
+            { id: "rescue-support", name: "معدات الصيانة والإنقاذ البحري" },
+            { id: "safety", name: "إجراءات الحماية والزي الكامل" }
+        ],
+        items: [
+            // 1. معدات التنفس والهواء المضغوط
+            {
+                id: "scuba-tank", category: "diving-gear",
+                name: "أسطوانة الهواء المضغوط (Scuba Tank)",
+                img: "images/diving/scuba-tank.jpg",
+                definition: "أسطوانة من الألومنيوم أو الصلب تتحمل ضغوطاً عالية جداً لتخزين الهواء المضغوط اللازم لتنفس الغطاس تحت الماء.",
+                benefit: "تُستخدم كمصدر الهواء الرئيسي للغطاس أثناء تنفيذ المهام البحرية والتدريبات تحت الأعماق."
+            },
+            {
+                id: "diving-regulator", category: "diving-gear",
+                name: "منظم التنفس الرئيسي والاحتياطي (Regulator & Octopus)",
+                img: "images/diving/diving-regulator.jpg",
+                definition: "جهاز ميكانيكي من مرحلتين لخفض ضغط الهواء الخارج من الأسطوانة إلى ضغط يناسب تنفس الإنسان عند أي عمق، مع منظم احتياطي للطوارئ.",
+                benefit: "يسمح للغطاس بالتنفس بسلاسة وأمان تحت الماء ويؤمّن مصدر هواء احتياطي في حالات الطوارئ."
+            },
+            {
+                id: "bcd-jacket", category: "diving-gear",
+                name: "سترة الطفو (BCD - Buoyancy Control Device)",
+                img: "images/diving/bcd-jacket.jpg",
+                definition: "سترة قابلة للنفخ والتفريغ يُثبت عليها أسطوانة الهواء وحزام الأثقال ومزودة بصمامات تحكم وتنفيس.",
+                benefit: "تُستخدم للتحكم في طفو الغطاس (الصعود، النزول، أو الثبات في العمق المطلوب) وحمل معدات الغطس."
+            },
+            {
+                id: "diving-compressor", category: "diving-gear",
+                name: "كمبروسور شحن أسطوانات الهواء",
+                img: "images/diving/diving-compressor.jpg",
+                definition: "ضاغط هواء عالي الضغط مزود بفلاتر تنقية متعددة المراحل لإزالة الرطوبة والزيوت والشوائب من الهواء.",
+                benefit: "يُستخدم لإعادة شحن أسطوانات الغطس بهواء نقي وصالح للتنفس تحت الأعماق."
+            },
+            {
+                id: "full-face-mask", category: "diving-gear",
+                name: "قناع الوجه الكامل للغطس التجاري (Full Face Mask)",
+                img: "images/diving/full-face-mask.jpg",
+                definition: "قناع متكامل يغطي العينين والأنف والفم بالكامل ومزود بمنظم تنفس مدمج ومنفذ للاتصال الصوتي.",
+                benefit: "يوفر حماية كاملة للوجه في المياه الباردة أو الملوثة ويسمح بالتحدث بوضوح مع فريق السطح."
+            },
+            {
+                id: "surface-air-umbilical", category: "diving-gear",
+                name: "خرطوم التغذية السطحي (Umbilical Hose)",
+                img: "images/diving/umbilical-hose.jpg",
+                definition: "حزمة خراطيم وكابلات متينة تربط الغطاس بمصدر الهواء والاتصال والأمان على سطح المركب.",
+                benefit: "يُستخدم في الغطس التجاري لتزويد الغطاس بالهواء المستمر لفترات طويلة ونقل الصوت والصورة."
+            },
+
+            // 2. أجهزة القياس والملاحة والاتصال
+            {
+                id: "depth-pressure-gauge", category: "diving-measuring",
+                name: "عداد العمق والضغط (SPG & Depth Gauge)",
+                img: "images/diving/depth-pressure-gauge.jpg",
+                definition: "لوحة عدادات متصلة بالمنظم تعرض ضغط الهواء المتبقي في الأسطوانة والعمق الحالي للغطاس بالمتر أو القدم.",
+                benefit: "تُستخدم لمراقبة مخزون الهواء بدقة وتحديد العمق وزمن الغطسة الآمن."
+            },
+            {
+                id: "dive-computer", category: "diving-measuring",
+                name: "كمبيوتر الغطس (Dive Computer)",
+                img: "images/diving/dive-computer.jpg",
+                definition: "جهاز إلكتروني يُرتدى على المعصم يحسب العمق، الزمن، درجة حرارة الماء، ومعدلات تخفيف الضغط.",
+                benefit: "يُستخدم لتنبيه الغطاس لتجنب الصعود السريع وحساب وقفات الأمان لمنع إصابات تخفيف الضغط."
+            },
+            {
+                id: "underwater-compass", category: "diving-measuring",
+                name: "البوصلة البحرية تحت الماء",
+                img: "images/diving/underwater-compass.jpg",
+                definition: "بوصلة مملوءة بسائل مقاوم للضغط ومضيئة لتحديد الاتجاهات في الرؤية المحدودة تحت الماء.",
+                benefit: "تُستخدم للملاحة البحرية وتحديد مسار الغطاس للوصول لموقع العمل والعودة لنقطة البداية."
+            },
+            {
+                id: "underwater-comms", category: "diving-measuring",
+                name: "جهاز الاتصال تحت الماء (Underwater Comms)",
+                img: "images/diving/underwater-comms.jpg",
+                definition: "نظام اتصال صوتي سلكي أو لاسلكي يربط بين الغطاس والمراقب على سطح الماء.",
+                benefit: "يُستخدم لتبادل التعليمات الفنية والتأكد من سلامة الغطاس طوال فترة المهمة."
+            },
+            {
+                id: "underwater-camera", category: "diving-measuring",
+                name: "كاميرا الفحص والتصوير تحت الماء",
+                img: "images/diving/underwater-camera.jpg",
+                definition: "كاميرا رقمية داخل غلاف مقاوم للضغط والماء (Housing) مزودة بإضاءة أمامية.",
+                benefit: "تُستخدم في توثيق حالة أبدان السفن والمنشآت البحرية وإعداد تقارير الفحص والصيانة."
+            },
+
+            // 3. العدد والأدوات البحرية وتحت الماء
+            {
+                id: "diving-knife", category: "underwater-tools",
+                name: "سكينة الغطس البحرية",
+                img: "images/diving/diving-knife.jpg",
+                definition: "سكينة من الستانلس ستيل أو التيتانيوم المقاوم للصدأ ذات نصل حاد ومسنن وجراب تثبيت.",
+                benefit: "تُستخدم كأداة أمان لقطع الحبال أو الشباك العالقة تحت الماء أو في المهام البسيطة."
+            },
+            {
+                id: "underwater-torch", category: "underwater-tools",
+                name: "كشاف الإضاءة تحت الماء (Dive Light)",
+                img: "images/diving/underwater-torch.jpg",
+                definition: "كشاف LED محكم الإغلاق ضد تسرب المياه والضغط العالي بقدرة إضاءة قوية.",
+                benefit: "يُستخدم للرؤية وفحص الهياكل البحرية في الأعماق المظلمة أو المياه العكرة."
+            },
+            {
+                id: "lift-bag", category: "underwater-tools",
+                name: "أكياس الرفع البحرية (Lift Bags)",
+                img: "images/diving/lift-bag.jpg",
+                definition: "أكياس قوية من القماش المشمع تُملأ بالهواء تحت الماء ومزودة بأحزمة وصمام تنفيس.",
+                benefit: "تُستخدم لرفع الأجسام الثقيلة والقطع المعدنية من قاع البحر إلى السطح بأمان."
+            },
+            {
+                id: "underwater-welding-holder", category: "underwater-tools",
+                name: "بنسة اللحام والقطع تحت الماء",
+                img: "images/diving/underwater-welding-holder.jpg",
+                definition: "حامل إلكترود معزول بالكامل ضد الماء يتحمل تيارات كهربائية عالية لعمليات اللحام الرطب.",
+                benefit: "يُستخدم في إصلاح ولحام أبدان السفن والهياكل البحرية المغمورة بالمياه."
+            },
+            {
+                id: "hull-scraping-tools", category: "underwater-tools",
+                name: "أدوات تنظيف وكشط أبدان السفن",
+                img: "images/diving/hull-scraping-tools.jpg",
+                definition: "فرش سلك ومكاشط فولاذية ومعدات تنظيف هيدروليكية مقاومة للصدأ.",
+                benefit: "تُستخدم لإزالة المحار والطحالب والشوائب البحرية العالقة بأبدان السفن ورفاصاتها."
+            },
+
+            // 4. معدات الصيانة والإنقاذ البحري
+            {
+                id: "smb-buoy", category: "rescue-support",
+                name: "عوامة تحديد الموقع السطحية (SMB)",
+                img: "images/diving/smb-buoy.jpg",
+                definition: "أنبوب مطاطي قابل للنفخ بلون برتقالي أو أصفر فاقع يُطلق من تحت الماء إلى السطح.",
+                benefit: "يُستخدم لتنبيه القوارب والمركبات البحرية إلى وجود غطاسين أسفل الماء وتحديد مكان الصعود."
+            },
+            {
+                id: "weight-belt", category: "rescue-support",
+                name: "حزام الأثقال (Weight Belt)",
+                img: "images/diving/weight-belt.jpg",
+                definition: "حزام متين سريع الفك تُركب عليه كتل من الرصاص المغلف أو العادي.",
+                benefit: "يُستخدم لمعادلة طفو بدلة الغطس ومساعدة الغطاس على النزول والاستقرار تحت الماء."
+            },
+            {
+                id: "decompression-chamber", category: "rescue-support",
+                name: "غرفة إعادة الضغط والعلاج بالأكسجين",
+                img: "images/diving/decompression-chamber.jpg",
+                definition: "غرفة فولاذية أسطوانية محكمة الإغلاق تُضبط بداخلها ضغوط الهواء والأكسجين طبياً.",
+                benefit: "تُستخدم لعلاج إصابات الغطس ومرض تخفيف الضغط وتأمين سلامة الغطاسين بعد الأعماق الكبيرة."
+            },
+            {
+                id: "dive-flag", category: "rescue-support",
+                name: "علم التحذير البحري (Dive Flag / Alpha Flag)",
+                img: "images/diving/dive-flag.jpg",
+                definition: "علم بحري قياسي (أبيض وأزرق أو أحمر بخط أبيض) يُرفع على القارب أو العوامة.",
+                benefit: "يُستخدم لتنبيه السفن واللنشات بوجود عمليات غطس في المنطقة وضرورة الإبطاء والابتعاد."
+            },
+
+            // 5. إجراءات الحماية والزي الكامل
+            {
+                id: "diving-safety", category: "safety",
+                name: "الزي الكامل ومهمات الوقاية لقسم الغطس",
+                img: "images/diving/safety-uniform.jpg",
+                definition: "بدلة الغطس النيوبرين (Wetsuit) العازلة للحرارة، قناع الوجه (الماسك)، الزعانف، القفازات الواقية، وحذاء الغطس (Booties).",
+                benefit: "يحافظ على درجة حرارة جسم الغطاس تحت الماء ويحميه من الجروح والاحتكاك بالصخور والهياكل البحرية مع ضمان وضوح الرؤية وسهولة الحركة."
+            },
+            {
+                id: "diving-emergency-kit", category: "safety",
+                name: "حقيبة الإسعافات الأولية وأسطوانة الأكسجين النقي",
+                img: "images/diving/emergency-kit.jpg",
+                definition: "حقيبة طوارئ بحرية تحتوي على أسطوانة أكسجين نقي 100% ومنظم تنفس طبي وأدوات إسعاف أولي.",
+                benefit: "تُستخدم للتدخل السريع وإسعاف الغطاس في حالات الاختناق أو إصابات تخفيف الضغط لحين وصول الدعم الطبي."
+            }
+        ]
+    },
+
+    machining: {
+        id: "machining",
+        title: "قسم التشغيل على الماكينات (الخراطة)",
+        shortDesc: "تعرف على المخارط والفرايز والمقاشط، أجهزة القياس الدقيقة، أقلام القطع ومثبتات الشغلة، الخامات المعدنية، وإجراءات الحماية.",
+        about: "يُعد قسم التشغيل على الماكينات (الخراطة) عصب الصناعات الهندسية والميكانيكية الدقيقة؛ حيث يتدرب الطالب على تشغيل المخارط العادية ومخارط الـ CNC، والفرايز، والمقاشط، وتنفيذ العمليات الأسطوانية والمخروطية والقلاووظ بدقة متناهية وفق الرسومات الهندسية ومعايير السلامة المهنية.",
+        categories: [
+            { id: "machining-machines", name: "ماكينات التشغيل والورش" },
+            { id: "machining-measuring", name: "أجهزة القياس الدقيقة" },
+            { id: "cutting-tools", name: "أقلام القطع ومثبتات الشغلة" },
+            { id: "hand-tools-materials", name: "العدد اليدوية والخامات وسوائل التبريد" },
+            { id: "safety", name: "إجراءات الحماية والزي الكامل" }
+        ],
+        items: [
+            // 1. ماكينات التشغيل والورش
+            {
+                id: "center-lathe", category: "machining-machines",
+                name: "المخرطة العامة (الزنبة / Center Lathe)",
+                img: "images/machining/center-lathe.jpg",
+                definition: "ماكينة تشغيل تدور فيها قطعة العمل حول محورها بينما يتحرك قلم القطع طولياً أو عرضياً لإزالة الرايش.",
+                benefit: "تُستخدم في تشكيل الأعمدة، الجلب، المخاريط، وتنفيذ القلاووظ الخارجي والداخلي بدقة."
+            },
+            {
+                id: "milling-machine", category: "machining-machines",
+                name: "ماكينة الفريزة الأفقية والرأسية (Milling Machine)",
+                img: "images/machining/milling-machine.jpg",
+                definition: "ماكينة تشغيل تدور فيها أداة القطع (السكينة) متعددة الأسنان بينما تُثبت الشغلة على فرش متحرك.",
+                benefit: "تُستخدم في تسوية الأسطح، فتح المجاري (الخوابير)، وتشكيل التروس والأشكال الهندسية المعقدة."
+            },
+            {
+                id: "shaper-machine", category: "machining-machines",
+                name: "ماكينة المقشطة النطاحة (Shaper)",
+                img: "images/machining/shaper-machine.jpg",
+                definition: "ماكينة تشغيل ذات حركة ترددية أفقية يحمل فيها التمساح قلم القطع لتسوية الأسطح المستوية.",
+                benefit: "تُستخدم في قشط وتسوية الأسطح المعدنية وفتح المجاري الداخلية والخارجية."
+            },
+            {
+                id: "surface-grinder", category: "machining-machines",
+                name: "ماكينة التجليخ السطحي والأسطواني",
+                img: "images/machining/surface-grinder.jpg",
+                definition: "ماكينة تشطيب دقيق تستخدم حجر جلخ كاشط دوار بسرعة عالية لإزالة طبقات ميكرونية من المعدن.",
+                benefit: "تُستخدم للوصول إلى درجات نعومة ودقة مقاسات فائقة للأسطح والأعمدة بعد المعالجة الحرارية."
+            },
+            {
+                id: "cnc-lathe", category: "machining-machines",
+                name: "ماكينة الخراطة الرقمية (CNC Lathe)",
+                img: "images/machining/cnc-lathe.jpg",
+                definition: "مخرطة متطورة تُدار بواسطة حاسوب ونظام تحكم رقمي مبرمج بأكواد G-Code.",
+                benefit: "تُستخدم في الإنتاج الكمي السريع للقطع الميكانيكية المعقدة بأعلى دقة وتكرارية."
+            },
+            {
+                id: "radial-drill", category: "machining-machines",
+                name: "المثقاب الشجرة والمثقاب الدف (Radial Drill)",
+                img: "images/machining/radial-drill.jpg",
+                definition: "ماكينة ثقب معدنية ثقيلة مزودة بذراع متحرك أو عمود رأسي لثقب القطع الميكانيكية الكبيرة.",
+                benefit: "تُستخدم في تنفيذ الثقوب، التوسيع (التخويش)، والتنعيم الداخلي في القطع الفولاذية."
+            },
+            {
+                id: "power-hacksaw-machining", category: "machining-machines",
+                name: "منشار التقطيع الآلي (Power Hacksaw)",
+                img: "images/machining/power-hacksaw.jpg",
+                definition: "منشار ميكانيكي ترددي مزود بمنجلة تثبيت ونظام تبريد لتقطيع الخامات المعدنية.",
+                benefit: "يُستخدم في تقطيع الأعمدة الفولاذية والنحاسية والألومنيوم بالمقاسات المطلوبة قبل وضعها على المخرطة."
+            },
+
+            // 2. أجهزة القياس الدقيقة
+            {
+                id: "machining-vernier", category: "machining-measuring",
+                name: "القدمة ذات الورنية (Vernier Caliper)",
+                img: "images/machining/vernier-caliper.jpg",
+                definition: "أداة قياس فولاذية دقيقة تقيس الأقطار الخارجية والداخلية والأعماق بدقة تصل إلى 0.02 مم.",
+                benefit: "تُستخدم لمراجعة أبعاد المشغولات المخرطة أثناء وبعد عمليات التشغيل."
+            },
+            {
+                id: "micrometer", category: "machining-measuring",
+                name: "الميكرومتر الخارجي والداخلي (Micrometer)",
+                img: "images/machining/micrometer.jpg",
+                definition: "جهاز قياس ميكانيكي أو رقمي عالي الدقة يعتمد على حركة عمود لولبي بدقة تصل إلى 0.01 مم.",
+                benefit: "يُستخدم في قياس الأقطار والسماكات الحساسة التي تتطلب دقة ميكرونية."
+            },
+            {
+                id: "dial-indicator", category: "machining-measuring",
+                name: "الساعة الميكانيكية (Dial Indicator)",
+                img: "images/machining/dial-indicator.jpg",
+                definition: "جهاز قياس مزود بمؤشر يتحرك عند ملامسة الإبرة للسطح لقياس التفاوت والانحراف في الاستقامة.",
+                benefit: "يُستخدم في ضبط مركزية الشغلة على ظرف المخرطة والتأكد من عدم وجود رفّة أو ميل."
+            },
+            {
+                id: "height-gauge", category: "machining-measuring",
+                name: "شوكة العلام ومقياس الارتفاع (Height Gauge)",
+                img: "images/machining/height-gauge.jpg",
+                definition: "جهاز قياس وتخطيط رأسي يُثبت على زهرة استواء (سطح مستوٍ) لتحديد الأبعاد والارتفاعات.",
+                benefit: "يُستخدم في شنكرة وتخطيط القطع المعدنية وتحديد مراكز الثقوب بدقة قبل التشغيل."
+            },
+            {
+                id: "thread-pitch-gauge", category: "machining-measuring",
+                name: "مشط القلاووظ ومحددات القياس (Thread Pitch Gauge)",
+                img: "images/machining/thread-pitch-gauge.jpg",
+                definition: "مجموعة رقائق فولاذية مسننة بأبعاد قياسية (متري وبوصة) لفحص خطوة سن القلاووظ.",
+                benefit: "تُستخدم لمعرفة خطوة القلاووظ والتأكد من مطابقة السنون المخرطة للمقاسات القياسية."
+            },
+
+            // 3. أقلام القطع ومثبتات الشغلة
+            {
+                id: "lathe-cutting-tools", category: "cutting-tools",
+                name: "أقلام الخراطة (الصلب السريع والكربيد)",
+                img: "images/machining/lathe-tools.jpg",
+                definition: "أدوات قطع بأشكال هندسية متنوعة (خراطة خارجية، داخلية، قلاووظ، قطع، وتجويف).",
+                benefit: "تُستخدم في إزالة الرايش وتشكيل المعدن حسب طبيعة العملية الهندسية المطلوبة."
+            },
+            {
+                id: "milling-cutters", category: "cutting-tools",
+                name: "سكاكين الفريزة (End Mills & Face Mills)",
+                img: "images/machining/milling-cutters.jpg",
+                definition: "أدوات قطع دوارة متعددة الأسنان مصنوعة من الصلب السريع أو لقيمات الكربيد.",
+                benefit: "تُستخدم في تسوية الأسطح وفتح المجاري وتشكيل التروس والكتف المعدنية."
+            },
+            {
+                id: "three-four-jaw-chuck", category: "cutting-tools",
+                name: "ظرف المخرطة (ثلاثي ورباعي الفكوك)",
+                img: "images/machining/lathe-chuck.jpg",
+                definition: "جهاز تثبيت معدني يُركب على عمود الدوران الرئيسي للمخرطة؛ الثلاثي يمسك الأسطوانات تلقائياً، والرباعي للقطع غير المنتظمة.",
+                benefit: "يُستخدم في مسك وتثبيت المشغولات المعدنية بإحكام ومركزية دقيقة أثناء الدوران."
+            },
+            {
+                id: "chuck-key-centers", category: "cutting-tools",
+                name: "مفتاح الظرف والزنبة الدوارة (Live Center)",
+                img: "images/machining/chuck-key.jpg",
+                definition: "مفتاح فولاذي لربط وفك فكوك الظرف، والزنبة الدوارة تُركب في الغراب المتحرك لسند الأعمدة.",
+                benefit: "تضمن تثبيت الشغلة بإحكام ومنع اهتزازها أو انحرافها أثناء التشغيل السريع."
+            },
+            {
+                id: "steady-rest", category: "cutting-tools",
+                name: "المخنقة الثابتة والمتحركة (Steady Rest)",
+                img: "images/machining/steady-rest.jpg",
+                definition: "مساند معدنية ذات ثلاثة فكوك قابلة للضبط تُركب على فرش المخرطة أو العربة.",
+                benefit: "تُستخدم لسند الأعمدة الطويلة والرفيعة لمنع انحنائها أو اهتزازها تحت ضغط قلم القطع."
+            },
+            {
+                id: "taps-dies", category: "cutting-tools",
+                name: "ذكور ولقم القلاووظ اليدوية",
+                img: "images/machining/taps-dies.jpg",
+                definition: "أدوات سنّ فولاذية مقساة؛ الذكور لعمل القلاووظ الداخلي واللقم لعمل القلاووظ الخارجي.",
+                benefit: "تُستخدم في عمل السنون اللولبية للثقوب والأعمدة يدوياً بدقة ومقاسات قياسية."
+            },
+
+            // 4. العدد اليدوية والخامات وسوائل التبريد
+            {
+                id: "files-knurling", category: "hand-tools-materials",
+                name: "المبارد الفولاذية وأداة الطرطرة (Knurling Tool)",
+                img: "images/machining/knurling-tool.jpg",
+                definition: "مبارد لتنعيم الحواف وإزالة الرايش، وأداة طرطرة مزودة ببكرتين مسننتين لتخشن سطح المعدن.",
+                benefit: "تُستخدم لتشطيب الحواف الحادة وعمل أسطح خشنة مانعة للانزلاق على مقابض العدد."
+            },
+            {
+                id: "surface-plate-vblock", category: "hand-tools-materials",
+                name: "زهرة الاستواء وبلوكات حرف V (V-Blocks)",
+                img: "images/machining/surface-plate.jpg",
+                definition: "لوح من الحديد الزهر أو الجرانيت مستوي تماماً مع كتل تثبيت بشكل حرف V للأعمدة.",
+                benefit: "تُستخدم كقاعدة قياسية دقيقة لوضع المشغولات أثناء عمليات التخطيط والشنكرة والفحص."
+            },
+            {
+                id: "metal-bars", category: "hand-tools-materials",
+                name: "أعمدة الصلب والنحاس والألومنيوم",
+                img: "images/machining/metal-bars.jpg",
+                definition: "خامات معدنية قياسية على شكل أعمدة أسطوانية أو مسدسة أو مربعة بدرجات صلادة مختلفة.",
+                benefit: "تمثل الخامات الأساسية لتشغيل وتصنيع التروس، الأعمدة، الجلب، والقطع الميكانيكية."
+            },
+            {
+                id: "cutting-fluid", category: "hand-tools-materials",
+                name: "سوائل التبريد والتزليق (الزيت المستحلب)",
+                img: "images/machining/cutting-fluid.jpg",
+                definition: "محلول تبريد مكون من زيت خاص مخلوط بالماء يُضخ على منطقة القطع أثناء التشغيل.",
+                benefit: "يُستخدم لخفض الحرارة الناتجة عن الاحتكاك، إطالة عمر أقلام القطع، وتحسين نعومة سطح الشغلة."
+            },
+
+            // 5. إجراءات الحماية والزي الكامل
+            {
+                id: "machining-safety", category: "safety",
+                name: "الزي الكامل وإجراءات الحماية في ورشة الخراطة",
+                img: "images/machining/safety-uniform.jpg",
+                definition: "ارتداء الأفرول المقفول بإحكام، نظارة الحماية الشفافة (Safety Goggles)، وحذاء السلامة بمقدمة فولاذية، مع منع ارتداء القفازات أو الساعات أو الملابس الفضفاضة تماماً.",
+                benefit: "يحمي العينين من تطاير الرايش المعدني الحار، ويمنع تشابك اليدين أو الملابس مع الظرف وأعمدة الماكينات الدوارة."
+            },
+            {
+                id: "chip-guard-brush", category: "safety",
+                name: "واقي الرايش وفرشاة التنظيف المعدنية",
+                img: "images/machining/chip-guard.jpg",
+                definition: "حاجز شفاف يُثبت فوق ظرف المخرطة ومنطقة القطع، مع فرشاة وخطاف مخصص لإزالة الرايش.",
+                benefit: "يمنع وصول الرايش المتطاير لوجه الطالب، ويؤكد عدم إزالة الرايش الحاد باليد مباشرة أو بالهواء المضغوط."
+            }
+        ]
     }
 };
