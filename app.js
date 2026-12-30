@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
     const params = new URLSearchParams(window.location.search);
+    const SITE_NAME = "الدليل الشامل لطلبة المدارس الصناعية بمحافظة جنوب سيناء";
 
     // 1. منطق الصفحة الرئيسية (index.html)
     const departmentsGrid = document.getElementById("departmentsGrid");
@@ -29,18 +30,19 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
-        document.title = `${dept.title} - دليلك داخل الورشة`;
+        document.title = `${dept.title} - ${SITE_NAME}`;
         document.getElementById("deptTitle").textContent = dept.title;
         document.getElementById("deptAbout").textContent = dept.about;
 
         const urlCat = params.get("cat");
-        let currentCategory = (urlCat && dept.categories.some(c => c.id === urlCat))
+        let currentCategory = (urlCat === "curricula" || (urlCat && dept.categories.some(c => c.id === urlCat)))
             ? urlCat
             : dept.categories[0].id;
 
         const itemsGrid = document.getElementById("itemsGrid");
         const globalSearch = document.getElementById("globalSearch");
 
+        // أزرار التصنيفات العادية
         dept.categories.forEach((cat, index) => {
             const btn = document.createElement("button");
             btn.className = `tab-btn ${cat.id === currentCategory ? "active" : ""}`;
@@ -54,6 +56,50 @@ document.addEventListener("DOMContentLoaded", () => {
             };
             tabsNav.appendChild(btn);
         });
+
+        // زر خانة المناهج الدراسية (يظهر تلقائياً في كل الـ 13 قسم)
+        const currBtn = document.createElement("button");
+        currBtn.className = `tab-btn curricula-tab-btn ${currentCategory === "curricula" ? "active" : ""}`;
+        currBtn.textContent = `📚 المناهج الدراسية`;
+        currBtn.onclick = () => {
+            document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+            currBtn.classList.add("active");
+            currentCategory = "curricula";
+            globalSearch.value = "";
+            renderCurricula();
+        };
+        tabsNav.appendChild(currBtn);
+
+        function renderCurricula() {
+            itemsGrid.innerHTML = "";
+            if (!dept.curricula || dept.curricula.length === 0) {
+                itemsGrid.innerHTML = `
+                    <div class="empty-msg curricula-coming-soon">
+                        <div class="coming-icon">⏳</div>
+                        <h3>جاري العمل على إضافة المناهج</h3>
+                        <p>سيتم توفير ملفات المناهج الدراسية الخاصة بـ ${dept.title} (الصف الأول والثاني والثالث) قريباً بإذن الله.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            dept.curricula.forEach(book => {
+                const card = document.createElement("div");
+                card.className = "item-card curriculum-card";
+                card.innerHTML = `
+                    <div class="curriculum-icon">📘</div>
+                    <div class="item-card-body">
+                        <span class="curriculum-grade">${book.grade}</span>
+                        <h3>${book.title}</h3>
+                        <p class="curriculum-desc">${book.description || ""}</p>
+                        <div class="curriculum-actions">
+                            <a href="${book.file}" target="_blank" rel="noopener noreferrer" class="curriculum-btn">فتح / تحميل PDF ←</a>
+                        </div>
+                    </div>
+                `;
+                itemsGrid.appendChild(card);
+            });
+        }
 
         function renderItems(items) {
             itemsGrid.innerHTML = "";
@@ -77,6 +123,10 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         function filterByCategory() {
+            if (currentCategory === "curricula") {
+                renderCurricula();
+                return;
+            }
             const filtered = dept.items.filter(item => item.category === currentCategory);
             renderItems(filtered);
         }
@@ -117,7 +167,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         const catObj = dept.categories.find(c => c.id === item.category);
-        document.title = `${item.name} - دليلك داخل الورشة`;
+        document.title = `${item.name} - ${SITE_NAME}`;
         document.getElementById("itemHeaderTitle").textContent = dept.title;
         document.getElementById("detailCat").textContent = catObj ? catObj.name : "";
         document.getElementById("detailName").textContent = item.name;
@@ -169,5 +219,28 @@ document.addEventListener("DOMContentLoaded", () => {
             `;
             detailImgEl.parentNode.appendChild(symbolBox);
         }
-    }
+
+        // عرض أيقونة/زرار فيديو الشرح على يوتيوب (إن وجد)
+        const oldVideoBox = document.getElementById("videoBox");
+        if (oldVideoBox) oldVideoBox.remove();
+
+        if (item.videoUrl) {
+            const videoBox = document.createElement("div");
+            videoBox.id = "videoBox";
+            videoBox.className = "info-block video-block";
+
+            videoBox.innerHTML = `
+                <h4>فيديو شرح مبسط:</h4>
+                <a href="${item.videoUrl}" target="_blank" rel="noopener noreferrer" class="youtube-btn">
+                    <span class="yt-icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                            <path d="M23.498 6.186a2.99 2.99 0 0 0-2.104-2.117C19.538 3.562 12 3.562 12 3.562s-7.538 0-9.394.507A2.99 2.99 0 0 0 .502 6.186C0 8.055 0 12 0 12s0 3.945.502 5.814a2.99 2.99 0 0 0 2.104 2.117c1.856.507 9.394.507 9.394.507s7.538 0 9.394-.507a2.99 2.99 0 0 0 2.104-2.117C24 15.945 24 12 24 12s0-3.945-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </span>
+                    <span>مشاهدة فيديو الشرح على YouTube</span>
+                </a>
+            `;
+            document.querySelector(".detail-info").appendChild(videoBox);
+        }
+        }
 });

@@ -586,6 +586,26 @@ const workshopData = {
         title: "قسم الكهرباء (الآلات الكهربائية)",
         shortDesc: "تعرف على أجهزة القياس، الماكينات، العدد اليدوية، العناصر الإلكترونية، دوائر التحكم، والرموز الكهربائية.",
         about: "يُعد قسم الكهرباء والآلات الكهربائية شريان الحياة لجميع المنشآت الصناعية والحديثة. يتدرب الطالب داخل الورشة على قراءة الدوائر الكهربائية والإلكترونية، استخدام أجهزة القياس الدقيقة، صيانة الآلات والمحركات، وفق أعلى معايير الأمان والسلامة المهنية.",
+curricula: [
+            {
+                grade: "الصف الأول",
+                title: "دليل الطالب - الصف الأول",
+                description: "مجمع دليل الطالب للصف الأول - فني الآلات الكهربية.",
+                file: "curricula/electricity/grade1-electricity.pdf"
+            },
+            {
+                grade: "الصف الثاني",
+                title: "دليل الطالب - الصف الثاني",
+                description: "يضم 5 وحدات: آلات التيار المستمر، مخططات التيار المستمر، المحولات الكهربية، وقاية وحماية الآلات، والصيانة الوقائية.",
+                file: "curricula/electricity/grade2-electricity.pdf"
+            },
+            {
+                grade: "الصف الثالث",
+                title: "دليل الطالب - الصف الثالث",
+                description: "دليل الطالب للصف الثالث - برنامج فني الآلات الكهربية.",
+                file: "curricula/electricity/grade3-electricity.pdf"
+            }
+        ],
         categories: [
             { id: "measuring", name: "أجهزة القياس والاختبار" },
             { id: "safety", name: "إجراءات الحماية والزي الكامل" },
@@ -864,7 +884,8 @@ const workshopData = {
                 img: "images/electricity/bjt.jpg",
                 symbolImg: "images/electricity/symbols/bjt-sym.png",
                 definition: "عنصر إلكتروني ذو ثلاثة أطراف (قاعدة، مجمع، باعث) يتحكم في تيار كبير بواسطة تيار صغير.",
-                benefit: "يُستخدم كمكبر للإشارات الإلكترونية أو كمفتاح إلكتروني سريع لتشغيل الأحمال والريليهات."
+                benefit: "يُستخدم كمكبر للإشارات الإلكترونية أو كمفتاح إلكتروني سريع لتشغيل الأحمال والريليهات.",
+                videoUrl: "https://youtube.com/shorts/L8I3LbVblfA?feature=share"
             },
             {
                 id: "mosfet-transistor", category: "semiconductors",
