@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daleelak-workshop-v1';
+const CACHE_NAME = 'daleelak-workshop-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
